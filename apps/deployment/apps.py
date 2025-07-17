@@ -1,0 +1,10 @@
+from django.apps import AppConfig
+
+
+class DeploymentConfig(AppConfig):
+    default_auto_field = 'django.db.models.BigAutoField'
+    name = 'apps.deployment'
+    verbose_name = 'Deployment'
+
+    def ready(self):
+        import apps.deployment.signals 

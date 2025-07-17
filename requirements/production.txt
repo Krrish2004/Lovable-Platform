@@ -1,0 +1,14 @@
+# Production requirements - extends base.txt
+-r base.txt
+
+# Production Server
+gunicorn==21.2.0
+uvicorn[standard]==0.27.1
+
+# Production Utilities
+whitenoise==6.6.0
+django-health-check==3.17.0
+
+# Monitoring
+newrelic==9.4.0
+prometheus-client==0.19.0 

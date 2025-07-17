@@ -1,0 +1,78 @@
+# ==================================================
+# YOSITE - AI-POWERED DEVELOPMENT PLATFORM
+# Environment Configuration File
+# ==================================================
+# Copy this file to .env and update with your actual values
+# Instructions: cp YoSite_environment_config.txt .env
+
+# ==================================================
+# DJANGO CORE SETTINGS
+# ==================================================
+SECRET_KEY=3qtyes5v5n89ry+wesgf2$0sc9+y!jsn6)tao)l3gx5(nw)(&
+DEBUG=True
+ALLOWED_HOSTS=localhost,127.0.0.1,0.0.0.0
+
+# ==================================================
+# DATABASE CONFIGURATION
+# ==================================================
+# SQLite (Development - Default)
+DATABASE_URL=sqlite:///db.sqlite3
+
+# PostgreSQL (Production - Recommended)
+# DATABASE_URL=postgresql://username:password@localhost:5432/yosite_db
+
+# ==================================================
+# REDIS CONFIGURATION (REQUIRED for WebSockets)
+# ==================================================
+REDIS_URL=redis://localhost:6379/0
+
+# ==================================================
+# AI API KEYS (REQUIRED for AI features)
+# ==================================================
+# Get from: https://platform.openai.com/api-keys
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Get from: https://console.anthropic.com/
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# ==================================================
+# EMAIL CONFIGURATION (Optional)
+# ==================================================
+EMAIL_BACKEND=django.core.mail.backends.smtp.EmailBackend
+EMAIL_HOST=smtp.gmail.com
+EMAIL_PORT=587
+EMAIL_USE_TLS=True
+EMAIL_HOST_USER=krrishchoudhary109@gmail.com
+EMAIL_HOST_PASSWORD=Airtel@1477
+
+# ==================================================
+# CELERY CONFIGURATION (Background Tasks)
+# ==================================================
+CELERY_BROKER_URL=redis://localhost:6379/0
+CELERY_RESULT_BACKEND=redis://localhost:6379/0
+
+# ==================================================
+# SECURITY & CORS SETTINGS
+# ==================================================
+CORS_ALLOW_ALL_ORIGINS=True
+CORS_ALLOWED_ORIGINS=http://localhost:3000,http://127.0.0.1:3000
+
+# ==================================================
+# QUICK SETUP INSTRUCTIONS
+# ==================================================
+# 1. Copy this file: cp YoSite_environment_config.txt .env
+# 2. Install Redis: sudo apt install redis-server
+# 3. Start Redis: redis-server
+# 4. Get OpenAI API key from https://platform.openai.com/api-keys
+# 5. Replace OPENAI_API_KEY above with your actual key
+# 6. Start YoSite: python manage.py runserver
+
+# ==================================================
+# MINIMUM REQUIRED FOR BASIC FUNCTIONALITY
+# ==================================================
+# SECRET_KEY=3qtyes5v5n89ry+wesgf2$0sc9+y!jsn6)tao)l3gx5(nw)(&
+# DEBUG=True
+# ALLOWED_HOSTS=localhost,127.0.0.1
+# DATABASE_URL=sqlite:///db.sqlite3
+# REDIS_URL=redis://localhost:6379/0
+# OPENAI_API_KEY=sk-your-actual-key 

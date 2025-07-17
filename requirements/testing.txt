@@ -1,0 +1,8 @@
+# Testing requirements - extends development.txt
+-r development.txt
+
+# Additional testing tools
+coverage==7.4.1
+pytest-xdist==3.5.0
+pytest-env==1.1.3
+responses==0.24.1 
