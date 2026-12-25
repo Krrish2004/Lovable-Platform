@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset=".github/images/banner-dark.webp">
+  <img alt="Lovable Simple: Describe a website in one line and a local model writes it." src=".github/images/banner-light.webp" width="100%">
+</picture>
+
 # Lovable Simple - AI Website Generator
 
 A simplified clone of Lovable.dev that generates complete websites from natural language using **Ollama + DeepSeek**. No authentication, no complex features - just pure AI-powered website generation with live preview.
@@ -11,8 +16,8 @@ Type "hello" → Get a complete website with HTML, CSS, and JS → Edit and prev
 ### Option 1: Docker (Recommended)
 ```bash
 # 1. Clone and start all services
-git clone <your-repo>
-cd lovable-simple
+git clone https://github.com/Krrish2004/Lovable-Platform.git
+cd Lovable-Platform
 docker-compose up -d
 
 # 2. Pull the AI model (wait for services to start first)
